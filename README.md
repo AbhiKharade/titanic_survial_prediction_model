@@ -24,3 +24,6 @@ Accuracy — overall correctness.
 Precision & Recall — useful if class imbalance matters.
 F1 Score — harmonic mean of precision & recall.
 ROC-AUC — rank-based performance
+
+**Dataset Path**
+https://www.kaggle.com/datasets/yasserh/titanic-dataset
